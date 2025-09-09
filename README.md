@@ -16,11 +16,3 @@ Lex programs for various compiler design tasks.
 | Program6.l   | Identifies functions and comments in C.  | [Lab-Programs/Program6.l](Lab-Programs/Program6.l). |
 | Program7.c   | Top-Down parsing using backtracking (brute force) method for a given grammar.  | [Lab-Programs/Program7.c](Lab-Programs/Program7.c)  |
 
-## 2. Assignment-Programs
-
-Additional Lex programs for assignments.
-
-| Program Name | Description | Link |
-|--------------|-------------|------|
-| Program1.l   | Assignment program for identifier recognition. | [Assignment-Programs/Program1.l](Assignment-Programs/Program1.l) |
-| Program2.l   | Assignment program for recognizing various representations of real numbers in programming languages. | [Assignment-Programs/Program2.l](Assignment-Programs/Program2.l) |
